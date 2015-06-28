@@ -33,6 +33,11 @@ Response variants
 ````
 "system_health": "green", 
 ````
+* Intrusion
+````
+"system_health": "red", 
+"status_msg_id": "system_intrusion", 
+````
 * Update available (for the sensor)
 ````
 "system_health": "orange", 
