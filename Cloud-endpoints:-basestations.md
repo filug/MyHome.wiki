@@ -225,6 +225,11 @@ Response variants
 "position_status":"probably_open"
 ````
 
+* unknown position
+````
+"position_status":"unknown"
+````
+
 * low battery warning
 ````
 "battery":{
