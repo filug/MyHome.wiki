@@ -48,7 +48,7 @@ Response
         }
     },
     "wifi_ssid":null,
-    "_id":"7C2F80800286"},    // camera MAC address
+    "_id":"7C2F80------"},    // camera MAC address
     
     {...2nd camera details}
 
