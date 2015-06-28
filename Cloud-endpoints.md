@@ -7,4 +7,4 @@ Some of them are used by [My Home](https://github.com/filug/MyHome/wiki) extensi
 
 Endpoints list
 --------------
-* [[Health|Cloud-endpoints:-Health]]
+* [[Health|Cloud-endpoints:-Health]] - generic information about system status
