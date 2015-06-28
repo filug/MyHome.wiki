@@ -54,3 +54,8 @@ Response
 
 ]
 ````
+
+Issues
+------
+* ````settings:connection```` is always ````cable```` even when camera is connected via *WiFi*.
+* ````wifi_ssid```` is always ````null````.
