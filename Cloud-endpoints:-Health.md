@@ -55,3 +55,23 @@ Update available (for the sensor)
     "sensors": {
         "total": 5, "ok": 4}
     }
+
+One of the sensor is offline
+----------------------------
+
+````
+{
+    "endnodes": {
+        "total": 5, "ok": 3
+    }, 
+    "basestations": {
+        "total": 1, "ok": 1
+    }, 
+    "system_health": "red", 
+    "status_msg_id": "endnode_offline", 
+    "updates_available": true, 
+    "sensors": {
+        "total": 5, "ok": 3
+    }
+}
+````
