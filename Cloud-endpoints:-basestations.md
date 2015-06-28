@@ -237,6 +237,11 @@ Response variants
 }
 ````
 
+* sensor firmware update available
+````
+"firmware_status": "ready_to_install"
+````
+
 Issues
 ------
 * there is no difference between ````endnodes```` and ````sensors```` node.
