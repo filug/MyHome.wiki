@@ -1,3 +1,3 @@
-[[Home|Home]]
-
-[[Gigaset elements cloud endpoints|Cloud-endpoints]]
+Navigation:
+* [[Home|Home]]
+* [[Cloud endpoints|Cloud-endpoints]]
