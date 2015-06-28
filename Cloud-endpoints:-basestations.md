@@ -208,6 +208,30 @@ Response
 ]
 ````
 
+Response variants
+-----------------
+* door open
+````
+"position_status":"open"
+````
+
+* door closed
+````
+"position_status":"closed"
+````
+
+* probably open
+````
+"position_status":"probably_open"
+````
+
+* low battery warning
+````
+"battery":{
+    "state":"critical"
+}
+````
+
 Issues
 ------
 * there is no difference between ````endnodes```` and ````sensors```` node.
