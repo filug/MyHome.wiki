@@ -1,4 +1,4 @@
 **Navigation:**
 * [[Home|Home]]
 * [[Cloud endpoints|Cloud-endpoints]]
- * [[Health|Cloud-endpoints: Health]] 
+ * [[/api/v2/me/health|Cloud-endpoints: health]] 
