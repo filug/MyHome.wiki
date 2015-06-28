@@ -1,77 +1,50 @@
+Information about health endpoint
+=================================
+
+Usage
+-----
+Basic information about system status.
+
 URL
-===
-    
-    https://api.gigaset-elements.com/api/v2/me/health
+---
+https://api.gigaset-elements.com/api/v2/me/health
 
 Response
-========
-
-OK
---
-
-    {
-        "sensors": {
-            "total": 5, "ok": 5
-        }, 
-        "basestations": {
-            "total": 1, "ok": 1
-        }, 
-        "system_health": "green", 
-        "endnodes": {
-            "total": 5, "ok": 5
-        }, 
-        "updates_available": false
-    }
-
-Intrusion
----------
-
-    {
-        "endnodes": {
-            "total": 5, "ok": 5
-        }, 
-        "basestations": {
-            "total": 1, "ok": 0
-        }, 
-        "system_health": "red", 
-        "status_msg_id": "system_intrusion", 
-        "updates_available": false, 
-        "sensors": {"total": 5, "ok": 5}
-    }
-
-Update available (for the sensor)
----------------------------------
-
-    {
-        "endnodes": {
-            "total": 5, "ok": 4
-    }, 
-    "basestations": {
-        "total": 1, "ok": 1
-    }, 
-    "system_health": "orange", 
-    "status_msg_id": "firmware_update_available", 
-    "updates_available": true, 
-    "sensors": {
-        "total": 5, "ok": 4}
-    }
-
-One of the sensor is offline
-----------------------------
-
+--------
 ````
 {
-    "endnodes": {
-        "total": 5, "ok": 3
+    "sensors": {
+        "total": 5, "ok": 5
     }, 
     "basestations": {
         "total": 1, "ok": 1
     }, 
-    "system_health": "red", 
-    "status_msg_id": "endnode_offline", 
-    "updates_available": true, 
-    "sensors": {
-        "total": 5, "ok": 3
-    }
+    "system_health": "green", 
+    "endnodes": {
+        "total": 5, "ok": 5
+    }, 
+    "updates_available": false
 }
 ````
+
+Response variants
+-----------------
+* "All is good"
+````
+"system_health": "green", 
+````
+* Update available (for the sensor)
+````
+"system_health": "orange", 
+"status_msg_id": "firmware_update_available", 
+"updates_available": true, 
+````
+* Sensor is offline
+````
+"system_health": "red", 
+"status_msg_id": "endnode_offline", 
+````
+
+Issues
+------
+* Information about *Gigaset elements camera* are not presented.
