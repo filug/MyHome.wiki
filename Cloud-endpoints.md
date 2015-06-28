@@ -7,5 +7,9 @@ Some of them are used by [My Home](https://github.com/filug/MyHome/wiki) extensi
 
 Endpoints list
 --------------
+* [[/api/v1/me/basestations|Cloud-endpoints: basestations]] - status information about:
+ * basestation, 
+ * sensors,
+ * intrusion configuration (?),
 * [[/api/v2/me/health|Cloud-endpoints: health]] - generic information about system status,
 * [[/api/v1/me/cameras|Cloud-endpoints: cameras]] - information about cameras
