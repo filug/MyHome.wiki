@@ -53,3 +53,4 @@ Response variants
 Issues
 ------
 * Information about *Gigaset elements camera* are not presented.
+* If more than one failure is detected, only one is presented here.
