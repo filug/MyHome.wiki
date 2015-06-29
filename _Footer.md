@@ -1,1 +1,1 @@
-[My Home](https://github.com/filug/MyHome) - Fast access to the [Gigaset elements](https://gigaset-elements.com) from [Chrome browser](http://www.google.com/chrome/).
+[My Home](https://github.com/filug/MyHome) - Access to [Gigaset elements](https://gigaset-elements.com) from [Chrome browser](http://www.google.com/chrome/).
