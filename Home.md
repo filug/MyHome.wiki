@@ -1,6 +1,6 @@
 My Home wiki
 ============
-![My Home wiki](https://github.com/filug/MyHome/blob/master/extension/icons/home128.png)
+![My Home wiki](https://github.com/filug/MyHome/blob/master/extension/icons/home/128/green.png)
 
 Idea
 ----
